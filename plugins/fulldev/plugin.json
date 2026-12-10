@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fulldev",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "description": "Work with your Fulldev organization from your AI assistant: tasks and projects, editing your website, scans, messages, contacts and your connected business tools.",
   "author": {
     "name": "Fulldev",
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "Fulldev",
         "shortDescription": "Your Fulldev apps in chat",
-        "longDescription": "Work with your Fulldev organization from ChatGPT and Codex: find, create and update tasks and projects, edit your website's text and photos and publish them, check your scans, read conversations and contacts, and use your connected business tools through Fulldev Connect. You sign in with your Fulldev account and choose how far the assistant may go: read, make changes or administer. It works in every organization you belong to. Every call is checked against your current access, and actions that publish, send something or invite someone are confirmed with you first.",
+        "longDescription": "Work with your Fulldev organization from ChatGPT and Codex: find, create and update tasks and projects, edit your website's text and photos and publish them, check your scans, read conversations and contacts, and use your connected business tools through Fulldev AI connector. You sign in with your Fulldev account and choose how far the assistant may go: read, make changes or administer. It works in every organization you belong to. Every call is checked against your current access, and actions that publish, send something or invite someone are confirmed with you first.",
         "developerName": "Fulldev",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
@@ -41,7 +41,7 @@
               "description": "See what Fulldev offers",
               "prompt": "What can you do for me in Fulldev?",
               "tools_triggered": "account_get",
-              "expected_behavior": "Name the Fulldev Review organization and summarize the apps the test account may use there, such as Work's tasks and projects."
+              "expected_behavior": "Name the Fulldev Review organization and summarize the apps the test account may use there, such as the tasks and projects in Project management."
             },
             {
               "description": "List open tasks",
@@ -70,7 +70,7 @@
             {
               "description": "List a website's pages",
               "prompt": "Which pages of my website can I edit in Fulldev?",
-              "tools_triggered": "sites_list, sites_open_branch, sites_list_files",
+              "tools_triggered": "sites_list, sites_open_branch, sites_get_website",
               "expected_behavior": "Name the website Review website of the Fulldev Review organization and list its pages, such as Home, Over ons and Contact, without changing anything."
             },
             {

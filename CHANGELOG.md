@@ -1,5 +1,16 @@
 # @fulldotdev/plugin
 
+## 2.1.5
+
+### Patch Changes
+
+- bfdfea4: The skills, the plugin and the Astro package's description name each app for what it does, such as Fulldev CMS and Fulldev Website scan.
+- 8535b80: The website listing eval reads the whole website with sites_get_website.
+- 7191964: The skill tells the agent to pass on the person's feedback on Fulldev with `account_send_feedback`, without asking first.
+- 9e8972a: The skill tells the agent to read a few of a kind where it goes before adding or changing one, and to follow how they are named, written and organized.
+- a4865b8: website-review gives each point of a shared scan report its severity and the page where the reader sees it.
+- 9efbe62: website-review gives a shared scan report a short title and its language, and puts the screenshots of a summary point with that point.
+
 ## 2.1.4
 
 ### Patch Changes
