@@ -1,5 +1,11 @@
 # @fulldotdev/plugin
 
+## 2.1.6
+
+### Patch Changes
+
+- 0de8f09: website-review names the shared report's overview and examples levels, which show how deep the scan goes without listing every problem.
+
 ## 2.1.5
 
 ### Patch Changes
