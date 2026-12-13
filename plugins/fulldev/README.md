@@ -21,6 +21,7 @@ The connector receives only the calls the assistant makes, not your conversation
 
 - **Claude**: add Fulldev from the directory, or in Claude Code run `/plugin marketplace add fulldotdev/plugin` and `/plugin install fulldev@fulldev`.
 - **ChatGPT and Codex**: add Fulldev from the Plugins directory, or run `codex plugin marketplace add fulldotdev/plugin` and `codex plugin add fulldev@fulldev`.
+- In **Google Antigravity**, run `agy plugin install https://github.com/fulldotdev/plugin/tree/main/plugins/fulldev` in your terminal. Open `/plugin`, expand **fulldev** under **Installed** and choose **Sign in**.
 
 More: [full.dev/en/ai-assistants](https://full.dev/en/ai-assistants/).
 

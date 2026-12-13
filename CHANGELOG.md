@@ -1,5 +1,15 @@
 # @fulldotdev/plugin
 
+## 2.2.0
+
+### Minor Changes
+
+- 79d88a3: Install the Fulldev connector and skills together in Google Antigravity.
+
+### Patch Changes
+
+- 4037363: The fulldev skill names account_prepare_photo_upload, with which a person sets their own photo through account_update_profile.
+
 ## 2.1.6
 
 ### Patch Changes
