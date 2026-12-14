@@ -11,7 +11,7 @@ The Fulldev plugin connects Claude, ChatGPT, Codex and Google Antigravity (inclu
 codex plugin add fulldev@openai-curated-remote
 
 # Google Antigravity
-agy plugin install https://github.com/fulldotdev/plugin/tree/claude-directory/plugins/fulldev
+agy plugin install https://github.com/fulldotdev/plugin/tree/antigravity/plugins/fulldev
 ```
 
 In ChatGPT, open **Plugins**, search for Fulldev and click **Install plugin**. Codex signed in to the same account has it too.

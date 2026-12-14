@@ -2,7 +2,7 @@
 
 Work with your Fulldev organization from your AI assistant: find, create and update tasks and projects in Fulldev Project management, edit and publish your website's text and photos in Fulldev CMS, check the findings of Fulldev Website scan, read conversations in Fulldev Message and contacts in Fulldev Contacts, and use your own connected business tools, such as Google or Shopify, through Fulldev AI connector. Owners and admins also manage their organization's members, invitations and teams.
 
-Depending on your permissions and connected services, Claude can send emails and WhatsApp messages, publish website changes and pages, create public links, delete your recordings and comments, delete calendar events, and change who can access websites and inboxes. Google Workspace admins can also create or suspend accounts and transfer files and calendars.
+Depending on your permissions and connected services, Antigravity can send emails and WhatsApp messages, publish website changes and pages, create public links, delete your recordings and comments, delete calendar events, and change who can access websites and inboxes. Google Workspace admins can also create or suspend accounts and transfer files and calendars.
 
 The plugin connects to Fulldev’s remote MCP server. Fulldev can use services you connect to your account. In a terminal, the assistant can run the Fulldev CLI locally, including through npx. The CLI signs in separately. The website review skill uses a browser and can upload approved screenshots and recordings. Anyone with a file link can access it even after you turn off the report link. The plugin has no hooks. Confirmation prompts depend on the action and your assistant’s settings.
 
@@ -24,7 +24,7 @@ Private suggestions are available to you and your authorized assistants. Prefere
 
 - **Claude**: add Fulldev from the directory, or in Claude Code run `/plugin marketplace add fulldotdev/plugin` and `/plugin install fulldev@fulldev`.
 - **ChatGPT and Codex**: add Fulldev from the Plugins directory, or run `codex plugin marketplace add fulldotdev/plugin` and `codex plugin add fulldev@fulldev`.
-- In **Google Antigravity**, run `agy plugin install https://github.com/fulldotdev/plugin/tree/claude-directory/plugins/fulldev` in your terminal. Open `/plugin`, expand **fulldev** under **Installed** and choose **Sign in**.
+- In **Google Antigravity**, run `agy plugin install https://github.com/fulldotdev/plugin/tree/antigravity/plugins/fulldev` in your terminal. Open `/plugin`, expand **fulldev** under **Installed** and choose **Sign in**.
 
 More: [full.dev/en/ai-assistants](https://full.dev/en/ai-assistants/).
 

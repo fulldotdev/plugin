@@ -1,7 +1,10 @@
 {
   "mcpServers": {
     "fulldev": {
-      "url": "https://app.full.dev/mcp"
+      "url": "https://app.full.dev/mcp",
+      "oauth": {
+        "clientId": "fulldev-antigravity"
+      }
     }
   }
 }
