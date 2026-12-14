@@ -1,6 +1,6 @@
 # Fulldev plugin
 
-The Fulldev plugin connects Claude, ChatGPT, Codex and Google Antigravity to Fulldev. It includes the Fulldev connector (`https://app.full.dev/mcp`) and the `fulldev` skill. See [plugins/fulldev](plugins/fulldev) for what it does and how it handles data.
+The Fulldev plugin connects Claude, ChatGPT, Codex and Google Antigravity (including Gemini Neon) to Fulldev. It includes the Fulldev connector (`https://app.full.dev/mcp`) and the `fulldev` skill. See [plugins/fulldev](plugins/fulldev) for what it does and how it handles data.
 
 ```sh
 # Claude Code
@@ -11,7 +11,7 @@ The Fulldev plugin connects Claude, ChatGPT, Codex and Google Antigravity to Ful
 codex plugin add fulldev@openai-curated-remote
 
 # Google Antigravity
-agy plugin install https://github.com/fulldotdev/plugin/tree/main/plugins/fulldev
+agy plugin install https://github.com/fulldotdev/plugin/tree/claude-directory/plugins/fulldev
 ```
 
 In ChatGPT, open **Plugins**, search for Fulldev and click **Install plugin**. Codex signed in to the same account has it too.

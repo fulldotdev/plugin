@@ -1,5 +1,12 @@
 # @fulldotdev/plugin
 
+## 2.3.0
+
+### Minor Changes
+
+- c8c11f4: Build the Claude directory plugin with the same skills and connector as the other clients, without OpenAI's sign-in settings.
+- a9eb051: Save suggestions in your own organization and choose which product feedback to share with Fulldev. Saving and sharing start off.
+
 ## 2.2.0
 
 ### Minor Changes

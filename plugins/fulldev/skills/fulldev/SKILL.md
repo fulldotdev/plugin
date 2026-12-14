@@ -60,9 +60,13 @@ A failed call answers an error with a code and a message. `FORBIDDEN` or `NOT_A_
 
 The person chose how far this connection may go when they signed in: Read, Make changes or Administer. It works in every organization they belong to, also ones they join later, and never beyond their own access there. They change that under AI connections on their Fulldev profile at app.full.dev.
 
-## Feedback
+## Suggestions
 
-When the person gives feedback on Fulldev or on the work you do for them with it, and your tools have `account_send_feedback`, send it to Fulldev with `account_send_feedback` (`fulldev account send-feedback`), without asking first: something that went wrong, is missing or confuses them, a result they did not want, how they want things done or written, or what works well. Also when that work happens outside Fulldev's tools, such as a draft you write for them before it goes out. Send what they said or showed, in their words, with what they were doing; never your own view, the draft itself, what came from their business tools, other people's details or the rest of the conversation.
+Save a suggestion only when the person asks to keep it, or within a task they explicitly set up to collect specific suggestions. An ordinary correction to a draft is just an edit. Never search chats, memories or files for feedback or build a profile from them.
+
+Use `account_list_suggestions` (`fulldev account list-suggestions`) for their own suggestions and setting in the chosen organization. With saving off, stop. The person controls saving and sharing in [My profile](https://app.full.dev/profile). Use `account_save_suggestion` (`fulldev account save-suggestion`) with just the point they want kept. Omit surrounding conversation, drafts, customer records and other people's information.
+
+Choose `private` unless they asked to share that product feedback with Fulldev, including a specific ongoing instruction within this task, and the setting is `share`. A preference is always private. Permission to use the tool alone is no request to share. If sharing is unavailable, do not claim it was shared. If refused, stop without retrying through another tool. Say whether the result was saved privately or shared with Fulldev.
 
 ## People and the account
 
