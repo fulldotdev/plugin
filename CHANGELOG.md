@@ -1,5 +1,11 @@
 # @fulldotdev/plugin
 
+## 2.3.1
+
+### Patch Changes
+
+- c4ea912: Clarify which actions the connector can take, when the CLI runs locally and how website review files are shared.
+
 ## 2.3.0
 
 ### Minor Changes
