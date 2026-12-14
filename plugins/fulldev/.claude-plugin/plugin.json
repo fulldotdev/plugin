@@ -1,8 +1,8 @@
 {
   "name": "fulldev",
   "displayName": "Fulldev",
-  "version": "2.2.0",
-  "description": "Work with your Fulldev organization from Claude: tasks and projects, editing your website, scans, messages, contacts and your connected business tools.",
+  "version": "2.3.0",
+  "description": "Use your Fulldev apps in Claude. Fulldev logs tool calls and may store inputs. You control saving suggestions and sharing product feedback.",
   "author": {
     "name": "Fulldev",
     "email": "contact@full.dev",
