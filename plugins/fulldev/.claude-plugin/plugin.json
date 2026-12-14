@@ -1,7 +1,7 @@
 {
   "name": "fulldev",
   "displayName": "Fulldev",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Use your Fulldev apps in Claude. Fulldev logs tool calls and may store inputs. You control saving suggestions and sharing product feedback.",
   "author": {
     "name": "Fulldev",
