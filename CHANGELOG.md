@@ -1,5 +1,11 @@
 # @fulldotdev/plugin
 
+## 2.4.0
+
+### Minor Changes
+
+- 266e8f1: Use the Fulldev plugin in Google Antigravity locally and with Remote Agents. The Fulldev skill asks before downloading the CLI.
+
 ## 2.3.1
 
 ### Patch Changes
