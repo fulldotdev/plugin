@@ -2,12 +2,9 @@
 
 Work with your Fulldev organization from your AI assistant: find, create and update tasks and projects in Fulldev Project management, edit and publish your website's text and photos in Fulldev CMS, check the findings of Fulldev Website scan, read conversations in Fulldev Message and contacts in Fulldev Contacts, and use your own connected business tools, such as Google or Shopify, through Fulldev AI connector. Owners and admins also manage their organization's members, invitations and teams.
 
-This plugin holds two things:
+Depending on your permissions and connected services, Claude can send emails and WhatsApp messages, publish website changes and pages, create public links, delete your recordings and comments, delete calendar events, and change who can access websites and inboxes. Google Workspace admins can also create or suspend accounts and transfer files and calendars.
 
-- **The Fulldev connector**, the remote MCP server at `https://app.full.dev/mcp`, run by Fulldev. It is the only service the plugin connects to.
-- **The `fulldev` skill**, which explains to the assistant how Fulldev works: use the tools of each app, such as work_list_tasks, update with the revision it read, confirm actions that send or invite with you first, and retry a write with the same idempotency key. In a terminal without the connector, the skill uses the [Fulldev CLI](https://www.npmjs.com/package/fulldev) instead.
-
-The plugin runs no code on your computer and has no hooks.
+The plugin connects to Fulldev’s remote MCP server. Fulldev can use services you connect to your account. In a terminal, the assistant can run the Fulldev CLI locally, including through npx. The CLI signs in separately. The website review skill uses a browser and can upload approved screenshots and recordings. Anyone with a file link can access it even after you turn off the report link. The plugin has no hooks. Confirmation prompts depend on the action and your assistant’s settings.
 
 ## Sign in and access
 
@@ -15,7 +12,7 @@ The first call asks you to sign in with your Fulldev account at app.full.dev. Yo
 
 ## Data
 
-Your assistant sends tool requests to https://app.full.dev/mcp. Fulldev logs the account, tool and outcome and may retain inputs for some tools. The plugin has no separate analytics endpoint. If you approve sharing a website review, uploaded files are public to anyone with their links. Your assistant's provider processes tool results under its own terms.
+Your assistant sends tool requests to https://app.full.dev/mcp. Fulldev logs the account, tool and outcome and may retain inputs for some tools. The plugin has no separate analytics endpoint. Your assistant's provider processes tool results under its own terms.
 
 ## Suggestions
 
