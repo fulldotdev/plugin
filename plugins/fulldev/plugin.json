@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "fulldev",
   "displayName": "Fulldev",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "Use Fulldev in Antigravity to manage tasks and projects, follow up on meetings, edit websites and work with connected business tools. You choose what the assistant can read or change.",
   "author": {
     "name": "Fulldev",
