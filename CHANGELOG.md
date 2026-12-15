@@ -1,5 +1,11 @@
 # @fulldotdev/plugin
 
+## 2.5.0
+
+### Minor Changes
+
+- d6a17da: Choose personal or organization ownership with --scope in app commands and the HTTP API, and the skill says when.
+
 ## 2.4.0
 
 ### Minor Changes

@@ -34,6 +34,8 @@ In a terminal, use the CLI for many changes or a large result even when the conn
 
 When there are several organizations, name one in every call: `organization` (its slug) for a tool, `--org <slug>` for the CLI, which sends it as `organization`. Without it the server answers `ORGANIZATION_REQUIRED`. Ask the person which one when it is not clear, and never guess, since a change in the wrong organization reaches another business.
 
+The person's own records, such as their feedback, tasks or contacts, are in their Personal, apart from every organization: name it with `scope` `personal` and no `organization` (`--scope personal` for the CLI) in every call, searches and follow-ups too. `account_get`'s `personal` says whether the connection may use it; when it may not, ask the person to allow access to their personal data for it, and never put the record in an organization instead.
+
 ## Read and change data
 
 `search` finds rows by words, the best first; `list` filters, such as by status, person or day, and pages with the cursor it returns. `get` reads one row with everything it has, such as a task's references; a task's, project's or company's thread of comments, changes and links is its activity.
