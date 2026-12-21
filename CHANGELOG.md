@@ -1,5 +1,11 @@
 # @fulldotdev/plugin
 
+## 3.0.0
+
+### Major Changes
+
+- 5628af6: Use an organization for all work. Remove --scope and its HTTP header. Use --org to choose an organization and isPrivate for work only you can see there.
+
 ## 2.5.0
 
 ### Minor Changes

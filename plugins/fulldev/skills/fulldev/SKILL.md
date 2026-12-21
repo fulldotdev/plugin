@@ -32,9 +32,7 @@ In a terminal, use the CLI for many changes or a large result even when the conn
 
 `account_get` gives the organizations and, in each, the person's member id. With the CLI, `fulldev tools` lists every command you may use and `fulldev <app>` one app's; `fulldev <app> <command> --help` shows a tool's description and fields, and with `--json` its input schema. Read a tool's input before you use it.
 
-When there are several organizations, name one in every call: `organization` (its slug) for a tool, `--org <slug>` for the CLI, which sends it as `organization`. Without it the server answers `ORGANIZATION_REQUIRED`. Ask the person which one when it is not clear, and never guess, since a change in the wrong organization reaches another business.
-
-The person's own records, such as their feedback, tasks or contacts, are in their Personal, apart from every organization: name it with `scope` `personal` and no `organization` (`--scope personal` for the CLI) in every call, searches and follow-ups too. `account_get`'s `personal` says whether the connection may use it; when it may not, ask the person to allow access to their personal data for it, and never put the record in an organization instead.
+When there are several organizations, name one in every call: `organization` (its slug) for a tool, `--org <slug>` for the CLI, which sends it as `organization`. Without it the server answers `ORGANIZATION_REQUIRED`. Ask the person which one when it is not clear, and never guess, since a change in the wrong organization reaches another business. For private work, use the intended organization and set `isPrivate` to true. Ask which organization if the person has not made it clear. Never create a shared item when the person asks for privacy.
 
 ## Read and change data
 
