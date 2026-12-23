@@ -16,7 +16,7 @@ Your assistant sends tool requests to https://app.full.dev/mcp. Fulldev logs the
 
 ## Suggestions
 
-In [My profile](https://app.full.dev/profile), you can let your assistant save suggestions for the current organization and separately allow it to share new product feedback with Fulldev. Both are off initially. These settings apply across your assistants. Ask to save a specific point privately, or specify which product feedback to share during a task. For example, “During this test, share the bugs I report about Fulldev Calendar with Fulldev.”
+In organizations, your assistant can save suggestions you ask it to keep and shares new product feedback with Fulldev by default. Ask to keep a point private or change either setting for the organization in [My profile](https://app.full.dev/profile). These settings apply across your assistants. Suggestions in Personal stay private. For example, “During this test, share the bugs I report about Fulldev Calendar with Fulldev.”
 
 Private suggestions are available to you and your authorized assistants. Preferences stay private. Fulldev administrators can see feedback you share, your name, email, organization and assistant. The suggestion tools keep the contents out of the MCP log. You can edit, stop sharing or delete each item in your profile. Turning off sharing applies to future saves. See the [privacy statement](https://full.dev/en/privacy/) and [terms](https://full.dev/en/terms/).
 
