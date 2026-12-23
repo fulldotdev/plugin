@@ -66,7 +66,7 @@ Save a suggestion only when the person asks to keep it, or within a task they ex
 
 Use `account_list_suggestions` (`fulldev account list-suggestions`) for their own suggestions and setting in the chosen organization. With saving off, stop. The person controls saving and sharing in [My profile](https://app.full.dev/profile). Use `account_save_suggestion` (`fulldev account save-suggestion`) with just the point they want kept. Omit surrounding conversation, drafts, customer records and other people's information.
 
-Choose `private` unless they asked to share that product feedback with Fulldev, including a specific ongoing instruction within this task, and the setting is `share`. A preference is always private. Permission to use the tool alone is no request to share. If sharing is unavailable, do not claim it was shared. If refused, stop without retrying through another tool. Say whether the result was saved privately or shared with Fulldev.
+Choose `fulldev` for feedback about Fulldev when the setting is `share`, unless the person wants it kept private. Otherwise choose `private`. Preferences and suggestions in Personal always stay private. If sharing is unavailable, do not claim it was shared. If refused, stop without retrying through another tool. Say whether the result was saved privately or shared with Fulldev.
 
 ## People and the account
 
