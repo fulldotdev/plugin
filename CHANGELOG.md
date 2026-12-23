@@ -1,5 +1,11 @@
 # @fulldotdev/plugin
 
+## 3.0.1
+
+### Patch Changes
+
+- 87919b5: Follow the workspace sharing setting for requested Fulldev product feedback and keep personal preferences private.
+
 ## 3.0.0
 
 ### Major Changes
