@@ -1,6 +1,6 @@
 # Fulldev plugin
 
-The Fulldev plugin connects Claude, ChatGPT, Codex and Google Antigravity (including Gemini Neon) to Fulldev. It includes the Fulldev connector (`https://app.full.dev/mcp`) and the `fulldev` skill. See [plugins/fulldev](plugins/fulldev) for what it does and how it handles data.
+The Fulldev plugin connects Claude, ChatGPT, Codex, Google Antigravity (including Gemini Neon) and Perplexity to Fulldev. It includes the Fulldev connector (`https://app.full.dev/mcp`) and the `fulldev` skill. See [plugins/fulldev](plugins/fulldev) for what it does and how it handles data.
 
 ```sh
 # Claude Code
@@ -16,11 +16,15 @@ agy plugin install https://github.com/fulldotdev/plugin/tree/antigravity/plugins
 
 In ChatGPT, open **Plugins**, search for Fulldev and click **Install plugin**. Codex signed in to the same account has it too.
 
-In Antigravity, open `/plugin`, expand **fulldev** under **Installed** and choose **Sign in**. Choose what Antigravity may do in Fulldev. The plugin already includes the MCP server.
+In Antigravity, open `/plugin`, expand **fulldev** under **Installed** and choose **Sign in**. The plugin already includes the MCP server.
+
+## Perplexity
+
+On a paid Perplexity plan, open **Plugins › Add custom › Import plugin from GitHub** and paste `https://github.com/fulldotdev/plugin/tree/main/plugins/fulldev`. Then select the Fulldev connector and sign in.
 
 ## T3 Code
 
-To share one sign-in across agents, turn on **Settings → Labs → MCP gateway**. Under **Settings → Tools**, add `fulldev` with URL `https://app.full.dev/mcp` and OAuth client ID `https://full.dev/oauth/t3.json`. Leave the client secret empty and sign in.
+To share one Fulldev login in T3 Code, add `fulldev` under **Settings → Tools** with `https://app.full.dev/mcp` as the URL, `https://full.dev/oauth/t3.json` as the OAuth client ID, and no secret. Then sign in.
 
 The gateway provides the server. To add just the skill, copy the [fulldev folder](plugins/fulldev/skills/fulldev) into your agent’s skills directory and start a new session. Skip the plugin install above to avoid registering the server twice.
 
