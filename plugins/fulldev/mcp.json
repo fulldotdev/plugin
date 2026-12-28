@@ -6,7 +6,12 @@
       "url": "https://app.full.dev/mcp",
       "extensions": {
         "com.openai": {
-          "auth": { "type": "oauth", "client": { "mode": "cimd" } }
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.full.dev/api/auth/oauth2/authorize",
+            "tokenUrl": "https://app.full.dev/api/auth/oauth2/token",
+            "client": { "mode": "cimd" }
+          }
         }
       }
     }
