@@ -8,7 +8,7 @@ The plugin connects to Fulldev’s remote MCP server. Fulldev can use services y
 
 ## Sign in and access
 
-The first call asks you to sign in with your Fulldev account at app.full.dev. You then choose how far the assistant may go: Read, Make changes or Administer. Make changes is already chosen, so one click on Allow is enough. The connection works in every organization you belong to, also ones you join later. Every call is checked against that choice and your current access in Fulldev. Change or revoke the connection under Integrations in Fulldev.
+The first call asks you to sign in with your Fulldev account at app.full.dev and click **Allow**. The connection follows your current permissions in every organization you belong to, including ones you join later and connected accounts you can access. Access to your Personal workspace can be included separately. Every call is checked against your current access in Fulldev, while older connections may still keep earlier restrictions. To adjust settings or revoke access, open [Connect](https://app.full.dev/integrations), go to **AI connections**, choose the app and open the connection.
 
 ## Data
 
@@ -22,9 +22,11 @@ Private suggestions are available to you and your authorized assistants. Prefere
 
 ## Install
 
-- **Claude**: add Fulldev from the directory, or in Claude Code run `/plugin marketplace add fulldotdev/plugin` and `/plugin install fulldev@fulldev`.
-- **ChatGPT and Codex**: add Fulldev from the Plugins directory, or run `codex plugin marketplace add fulldotdev/plugin` and `codex plugin add fulldev@fulldev`.
+- **Claude:** Add a custom connector under **Customize › Connectors** with `https://app.full.dev/mcp`, or run `/plugin marketplace add fulldotdev/plugin` and `/plugin install fulldev@fulldev` in Claude Code.
+- **ChatGPT and Codex:** Install Fulldev from **Plugins**, or run `codex plugin add fulldev@openai-curated-remote`.
 - In **Google Antigravity**, run `agy plugin install https://github.com/fulldotdev/plugin/tree/antigravity/plugins/fulldev` in your terminal. Open `/plugin`, expand **fulldev** under **Installed** and choose **Sign in**.
+- **T3 Code**. To share one Fulldev login in T3 Code, add `fulldev` under **Settings → Tools** with `https://app.full.dev/mcp` as the URL, `https://full.dev/oauth/t3.json` as the OAuth client ID, and no secret. Then sign in.
+- **Perplexity**. On a paid Perplexity plan, open **Plugins › Add custom › Import plugin from GitHub** and paste `https://github.com/fulldotdev/plugin/tree/main/plugins/fulldev`. Then select the Fulldev connector and sign in.
 
 More: [full.dev/en/ai-assistants](https://full.dev/en/ai-assistants/).
 

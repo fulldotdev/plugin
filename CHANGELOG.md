@@ -1,5 +1,12 @@
 # @fulldotdev/plugin
 
+## 3.0.2
+
+### Patch Changes
+
+- d1ef53d: Remove suggested prompts from the Fulldev plugin.
+- 02072d9: Declare Fulldev’s OAuth authorization and token endpoints for the OpenAI plugin directory.
+
 ## 3.0.1
 
 ### Patch Changes

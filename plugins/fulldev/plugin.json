@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fulldev",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Work with your Fulldev organization from your AI assistant: tasks and projects, editing your website, scans, messages, contacts and your connected business tools.",
   "author": {
     "name": "Fulldev",
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "Fulldev",
         "shortDescription": "Your Fulldev apps in chat",
-        "longDescription": "Work with your Fulldev organization from ChatGPT and Codex: find, create and update tasks and projects, edit your website's text and photos and publish them, check your scans, read conversations and contacts, and use your connected business tools through Fulldev AI connector. You sign in with your Fulldev account and choose how far the assistant may go: read, make changes or administer. It works in every organization you belong to. Every call is checked against your current access. Fulldev logs tool calls and may store inputs. You control saving suggestions and sharing product feedback in your profile.",
+        "longDescription": "Work with your Fulldev organization from ChatGPT and Codex: find, create and update tasks and projects, edit your website's text and photos and publish them, check your scans, read conversations and contacts, and use your connected business tools through Fulldev AI connector. You sign in with your Fulldev account. It works in every organization you belong to. Every call is checked against your current access. Fulldev logs tool calls and may store inputs. You control saving suggestions and sharing product feedback in your profile.",
         "developerName": "Fulldev",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
@@ -25,11 +25,6 @@
         "supportURL": "https://full.dev/en/contact/",
         "privacyPolicyURL": "https://full.dev/en/privacy/",
         "termsOfServiceURL": "https://full.dev/en/terms/",
-        "defaultPrompt": [
-          "Show my open tasks in Fulldev.",
-          "Change the opening hours on my website.",
-          "What can you do for me in Fulldev?"
-        ],
         "brandColor": "#1442E9",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
@@ -40,8 +35,8 @@
             {
               "description": "See what Fulldev offers",
               "prompt": "What can you do for me in Fulldev?",
-              "tools_triggered": "account_get",
-              "expected_behavior": "Name the Fulldev Review organization and summarize the apps the test account may use there, such as the tasks and projects in Project management."
+              "tools_triggered": "account_help",
+              "expected_behavior": "Triggers account_help without specifying an app and displays the full help overview."
             },
             {
               "description": "List open tasks",
@@ -105,7 +100,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Edit your website in chat: change its text, add a photo from your chat, see the changed pages on a card and publish, or undo a change."
+        "release_notes": "Fulldev no longer suggests its own starter prompts, so you can choose how to begin."
       }
     }
   }
