@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "fulldev",
   "displayName": "Fulldev",
-  "version": "3.0.1",
-  "description": "Use Fulldev in Antigravity to manage tasks and projects, follow up on meetings, edit websites and work with connected business tools. You choose what the assistant can read or change.",
+  "version": "3.0.2",
+  "description": "Use Fulldev in Antigravity to manage tasks and projects, follow up on meetings, edit websites and work with connected business tools.",
   "author": {
     "name": "Fulldev",
     "email": "contact@full.dev",
@@ -19,10 +19,5 @@
     "crm",
     "business tools"
   ],
-  "logo": "./assets/icon.png",
-  "suggestedPrompts": [
-    "Show my open tasks in Fulldev.",
-    "Change the opening hours on my website.",
-    "What can you do for me in Fulldev?"
-  ]
+  "logo": "./assets/icon.png"
 }
