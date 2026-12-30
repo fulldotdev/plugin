@@ -8,7 +8,7 @@ The plugin connects to Fulldev’s remote MCP server. Fulldev can use services y
 
 ## Sign in and access
 
-The first call asks you to sign in with your Fulldev account at app.full.dev and click **Allow**. The connection follows your current permissions in every organization you belong to, including ones you join later and connected accounts you can access. Access to your Personal workspace can be included separately. Every call is checked against your current access in Fulldev, while older connections may still keep earlier restrictions. To adjust settings or revoke access, open [Connect](https://app.full.dev/integrations), go to **AI connections**, choose the app and open the connection.
+The first call asks you to sign in with your Fulldev account at app.full.dev and click **Allow**. The connection follows your current permissions in every organization you belong to, including ones you join later and connected accounts you can access. Access to your Personal workspace can be included separately. Every call is checked against your current access in Fulldev, while older connections may still keep earlier restrictions. To adjust settings or revoke access, open [Integrations](https://app.full.dev/integrations), go to **AI connections**, choose the app and open the connection.
 
 ## Data
 
