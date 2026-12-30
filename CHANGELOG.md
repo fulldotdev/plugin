@@ -1,5 +1,11 @@
 # @fulldotdev/plugin
 
+## 3.0.3
+
+### Patch Changes
+
+- cc4a726: Update CLI and plugin help to point people to Integrations for managing AI connections.
+
 ## 3.0.2
 
 ### Patch Changes
